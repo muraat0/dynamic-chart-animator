@@ -2,7 +2,7 @@ import os
 import cv2
 import numpy as np
 from PIL import Image
-import gc  # RAM'i temizlemek için Çöp Toplayıcı (Garbage Collector) eklendi
+import gc 
 from flask import Flask, render_template, request, jsonify
 from werkzeug.utils import secure_filename
 

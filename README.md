@@ -10,7 +10,7 @@ Statik bir fiyat grafiği ekran görüntüsünü (örneğin bir CS2 skin'inin fi
 
 | Girdi (statik ekran görüntüsü) | Çıktı (animasyonlu GIF) |
 |---|---|
-| <img src="uploads/WhatsApp_Image_2026-06-20_at_22.38.53.jpeg" width="300" alt="Örnek girdi" /> | <img src="static/videos/animated_WhatsApp_Image_2026-06-20_at_22.gif" width="300" alt="Örnek çıktı" /> |
+| <img src="docs/ornek-girdi.jpeg" width="300" alt="Örnek girdi" /> | <img src="docs/ornek-cikti.gif" width="300" alt="Örnek çıktı" /> |
 
 <!-- TODO: Web arayüzünün ekran görüntüsünü ekle, ör. docs/arayuz.png
 ![Arayüz](docs/arayuz.png)
@@ -67,14 +67,23 @@ Ardından tarayıcıda **http://127.0.0.1:5001** adresini açın, grafik görsel
 ├── app.py               # Flask sunucusu ve animasyon motoru
 ├── templates/
 │   └── index.html       # Yükleme ve önizleme arayüzü
-├── uploads/             # Yüklenen görseller (örnek girdi burada)
-├── static/videos/       # Üretilen GIF'ler (örnek çıktı burada)
+├── tests/               # Testler (pytest)
+├── docs/                # Örnek girdi ve çıktı
+├── uploads/             # Yüklenen görseller (çalışırken oluşur)
+├── static/videos/       # Üretilen GIF'ler (çalışırken oluşur)
 ├── requirements.txt     # Python bağımlılıkları
 ├── Kurulum.bat          # Windows kurulum betiği
 └── Baslat.bat           # Windows başlatma betiği
 ```
 
+## 🧪 Testler
+
+```bash
+pip install pytest
+python -m pytest
+```
+
 ## 📝 Notlar ve Sınırlar
 
-- Uygulama Flask'ın geliştirme sunucusunda `debug=True` ile çalışır; yalnızca kendi bilgisayarınızda kullanım içindir.
+- Uygulama Flask'ın geliştirme sunucusunda çalışır; yalnızca kendi bilgisayarınızda kullanım içindir. Hata ayıklama modu kapalıdır, açmak için `FLASK_DEBUG=1` ayarlayın.
 - Yüklenen görseller ve üretilen GIF'ler otomatik silinmez; `uploads/` ve `static/videos/` klasörlerinde birikir.
